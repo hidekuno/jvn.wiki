@@ -7,3 +7,7 @@ docker run --name pgadmin \
        -e "PGADMIN_DEFAULT_PASSWORD=test" \
        -d dpage/pgadmin4
 ```
+
+```
+http://127.0.0.1:8080/browser/
+```
